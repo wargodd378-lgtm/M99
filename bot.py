@@ -298,7 +298,7 @@ def load_sheet(spreadsheet_id, gid):
 
     df_raw = pd.read_csv(url, dtype=str, header=None)
 
-    header_row = 39
+    header_row = None
 
     for i in range(len(df_raw)):
         row = df_raw.iloc[i].fillna("").astype(str)
