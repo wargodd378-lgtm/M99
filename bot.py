@@ -305,7 +305,7 @@ def load_sheet(spreadsheet_id, gid):
         row_text = " ".join(row).upper()
 
         # cocok untuk ORDER
-        if "Column 40" in row_text:
+        if "NOMOR ORDER" in row_text:
             header_row = i
             break
 
